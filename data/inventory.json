@@ -1,0 +1,11 @@
+{
+  "warehouse": "Portland DC-3",
+  "items": [
+    { "sku": "BRK-001", "name": "Ceramic brake pads", "quantity": 140, "unit_price": 24.99 },
+    { "sku": "FLT-207", "name": "Oil filter", "quantity": 320, "unit_price": 8.5 },
+    { "sku": "BAT-12V", "name": "12V AGM battery", "quantity": 42, "unit_price": 129.0 },
+    { "sku": "WPR-556", "name": "Wiper blade 22in", "quantity": 210, "unit_price": 11.25 },
+    { "sku": "SPK-IR9", "name": "Iridium spark plug", "quantity": 480, "unit_price": 9.75 },
+    { "sku": "ALT-90A", "name": "Alternator 90A", "quantity": 18, "unit_price": 189.5 }
+  ]
+}
