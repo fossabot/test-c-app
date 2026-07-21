@@ -1,4 +1,6 @@
 # invreport
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Frobszumski%2Ftest-c-app.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Frobszumski%2Ftest-c-app?ref=badge_shield)
+
 
 A tiny C++17 CLI app that generates an inventory value report from a JSON
 file. Exists mainly as a test fixture for scanning **vendored C++
@@ -36,3 +38,7 @@ make
 
 Expect a `char_traits<fmt::char8_t>` deprecation warning from modern
 clang when compiling — a genuine side effect of the stale fmt 6.1.2.
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Frobszumski%2Ftest-c-app.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Frobszumski%2Ftest-c-app?ref=badge_large)
